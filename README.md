@@ -1,6 +1,5 @@
 Hello I am Supratim Das a Computer Science Student. 
-Passionate about DSA and Web Development.
-Learning Computer Vision.
+Passionate about DSA and AI-ML.
 
 # Tech Stack
 <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/222a23ca-d85c-4e13-87d1-611a9b819fd9" />
