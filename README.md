@@ -8,7 +8,7 @@ Passionate about problem-solving and building intelligent solutions through **Ma
 
 <h3>💬 Contact Me</h3>
 
-<a href="mailto:supratimdas699@gmail.com"><img src="https://img.shields.io/badge/EMAIL-39FF14?style=for-the-badge&logo=gmail&logoColor=black" alt="Email me" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=supratimdas699%40gmail.com"><img src="https://img.shields.io/badge/EMAIL-39FF14?style=for-the-badge&logo=gmail&logoColor=black" alt="Email me" /></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/supratim-das-211b46290/"><img src="https://img.shields.io/badge/LINKEDIN-B026FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
